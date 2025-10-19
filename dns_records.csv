@@ -1,0 +1,4 @@
+domainName, a, aaaa, mx
+google.com, 8.8.8.8, 8888::, mail@google.com
+cloudflare.com, 1.1.1.1, 1111::, mail@cloudflare.com
+ibm.com, 1.2.3.4, 1234::, mail@ibm.com

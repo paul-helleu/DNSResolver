@@ -1,0 +1,81 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="500"
+        x:Class="App.MainWindow"
+        Title="DNS Resolver"
+        Background="#f9f9f9">
+
+    <Grid RowDefinitions="*,Auto,*">
+
+        <Border Grid.Row="1"
+                Background="White"
+                CornerRadius="10"
+                Padding="20"
+                BorderThickness="1"
+                BorderBrush="#ccc"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center">
+            <StackPanel Spacing="16"
+                        Width="350">
+
+                <TextBlock Text="Adresse IP du serveur :"
+                           FontSize="13"
+                           FontWeight="Bold"
+                           Margin="0,0,0,1"
+                           Foreground="#333" />
+
+                <TextBox x:Name="IpInputBox"
+                         Watermark="Entrez l'adresse IP du serveur..."
+                         FontSize="14"
+                         Padding="6"
+                         Background="White"
+                         Margin="0,0,0,4"
+                         BorderBrush="#ccc"
+                         BorderThickness="1" />
+
+                <TextBlock x:Name="OutputText"
+                           MaxWidth="500"
+                           Text=""
+                           FontSize="14"
+                           FontWeight="Medium"
+                           TextAlignment="Center"
+                           TextWrapping="Wrap"
+                           Foreground="#333"
+                           Background="#f0f0f0"
+                           Padding="10" />
+
+                <TextBox x:Name="InputBox"
+                         Watermark="Entrez un nom de domaine..."
+                         FontSize="14"
+                         Padding="6"
+                         Margin="0"
+                         Background="White"
+                         BorderBrush="#ccc"
+                         BorderThickness="1" />
+
+                <StackPanel Orientation="Vertical">
+                    <TextBlock Text="Choisissez un type de requête :"
+                               FontSize="13"
+                               FontWeight="Bold"
+                               Margin="0,0,0,4" />
+                    <StackPanel Spacing="4">
+                        <RadioButton x:Name="RadioA" Content="A" GroupName="Options" />
+                        <RadioButton x:Name="RadioAAAA" Content="AAAA" GroupName="Options" />
+                        <RadioButton x:Name="RadioMx" Content="MX" GroupName="Options" />
+                        <RadioButton x:Name="RadioAll" Content="TOUS" GroupName="Options" />
+                    </StackPanel>
+                </StackPanel>
+
+                <Button Content="Valider"
+                        Width="100"
+                        HorizontalAlignment="Center"
+                        Padding="6"
+                        Background="#007ACC"
+                        Foreground="White"
+                        Click="OnValiderClick" />
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
